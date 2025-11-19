@@ -1,0 +1,7 @@
+1. open anaconda prompt from start
+2. conda activate cv_env
+3. cd C:\Users\vibhu\final-devhealth\final-devhealth\archive
+4. python run.py (it should show a link of 127.0.0.1:5000)
+5. now in this folder url, type cmd
+6. npm start
+7. it will run but try going through pages a little, going to another url can take some time for the first time.
